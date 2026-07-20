@@ -3,7 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Polynomial/Polynomial.vcxproj" />
-  <Project Path="SuperIntArray/SuperIntArray.vcxproj" />
-  <Project Path="Time/Time.vcxproj" />
+  <Project Path="Polynomial/Polynomial.vcxproj" Id="97f97ce4-9362-42c7-946d-8bf71b506653" />
+  <Project Path="SuperIntArray/SuperIntArray.vcxproj" Id="d57f61e7-46f1-415d-83c5-9f1af5a778ed" />
+  <Project Path="Time/Time.vcxproj" Id="53660fa3-49ba-4d2b-a067-79ffd3419dfc" />
 </Solution>
